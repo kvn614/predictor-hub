@@ -1,0 +1,16 @@
+[build-system]
+requires = ['poetry-core>=1.0.0']
+build-backend = 'poetry.core.masonry.api'
+
+[tool.poetry]
+name = 'predictor-hub'
+version = '1.0'
+description = 'A machine learning model comparison and selection tool'
+
+[tool.poetry.dependencies]
+python = '^3.9'
+scikit-learn = '^1.0'
+pandas = '^1.4'
+numpy = '^1.22'
+
+[tool.poetry.dev-dependencies]
