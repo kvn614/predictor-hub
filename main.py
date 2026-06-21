@@ -1,17 +1,14 @@
-import pandas as pd
 from data_preprocessor import DataPreprocessor
+import pandas as pd
 
 
-def main():
-    # Load data
-    data = pd.read_csv('data.csv')
-
-    # Create data preprocessor instance
-    preprocessor = DataPreprocessor(data)
-
-    # Preprocess and visualize data
-    preprocessed_data = preprocessor.preprocess()
-    preprocessor.visualize()
+def main):
+    data_path = 'data.csv'
+    preprocessor = DataPreprocessor(data_path)
+    preprocessor.load_data()
+    preprocessor.handle_missing_values()
+    scaled_data = preprocessor.scale_data()
+    print(scaled_data.head())
 
 if __name__ == '__main__':
-    main()
+    main())
